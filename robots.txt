@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://trust-website.deepeshkc.workers.dev/sitemap.xml
+Sitemap: https://bsrgstrust.org.np/sitemap.xml

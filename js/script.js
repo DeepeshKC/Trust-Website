@@ -5,7 +5,7 @@ const businessConfig = {
   metaDescription: "Baa Aama Ghar in Bharatpur, Chitwan offers welcoming accommodation, elderly day care, companionship and spiritual activities. Contact us to enquire.",
   ogTitle: "Baa Aama Ghar | Accommodation & Elderly Care in Chitwan",
   ogDescription: "Discover Baa Aama Ghar in Bharatpur, Chitwan, offering comfortable accommodation, elderly day care and spiritual activities.",
-  ogImage: "https://trust-website.deepeshkc.workers.dev/images/baa-aama-ghar-social.webp",
+  ogImage: "https://bsrgstrust.org.np/images/baa-aama-ghar-social.webp",
   favicon: "./images/favicon.svg",
   heroLabel: "BAA AAMA GHAR · BHARATPUR, CHITWAN",
   heroTitle: "A Peaceful Stay. A Feeling of Home.",
